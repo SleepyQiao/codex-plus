@@ -1,0 +1,33 @@
+# Flutter/Dart generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+.tmp/
+target/
+
+# Flutter Windows generated engine artifacts
+windows/flutter/ephemeral/
+
+# Local Codex/agent workspace artifacts
+.agents/
+.codex/
+.superpowers/
+skills-lock.json
+
+# IDE and OS noise
+.idea/
+.vscode/
+*.iml
+*.log
+Thumbs.db
+Desktop.ini
+
+# Compiled/native outputs
+*.dll
+*.exe
+*.exp
+*.lib
+*.pdb
+*.obj
